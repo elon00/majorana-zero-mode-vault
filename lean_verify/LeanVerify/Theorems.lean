@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms majorana_zero_mode_vault_reentrancy_blocked
+#print axioms majorana_zero_mode_vault_underpaid_rejected
+#print axioms majorana_zero_mode_vault_zero_owner_rejected
+#print axioms majorana_zero_mode_vault_mint_preserves_cap
+#print axioms majorana_zero_mode_vault_mint_conserves_supply_diff
+end LeanVerify
